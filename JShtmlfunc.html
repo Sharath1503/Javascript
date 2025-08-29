@@ -1,0 +1,67 @@
+<html>
+    <body>
+        <h1 id="name"> Welcome to tech pro IT Technologies</h1>
+        <input type="text" id="txt1" />
+        <input type="text" id="txt2" />
+        <button onclick = "Add()" id="bt" class="button"> Add</button>
+        <p id="addition" ></p><br>
+
+        <input type="text" id="txt3" />
+        <input type="text" id="txt4" />
+        <button onclick = "Subtract()" id="bt" class="button">Subtract</button>
+        <p id="subtraction" ></p><br>
+
+        <input type="text" id="txt5" />
+        <input type="text" id="txt6" />
+        <button onclick = "Division()" id="bt" class="button">Divide</button>
+        <p id="Division" ></p><br>
+
+        <input type="text" id="txt7" />
+        <input type="text" id="txt8" />
+        <button onclick = "Multiply()" id="bt" class="button">Multiply</button>
+        <p id="Multiplication"></p><br>
+
+        
+        <script>
+            function Add()
+            {
+                // alert("You've clicked on button");
+
+                // document.body.style.backgroundColor="red"
+
+                // document.getElementById("bt").style.backgroundColor="black"
+                // document.getElementById("bt").style.color="white"
+
+                // var name = "This is Software Training Institute"
+                // document.getElementById("name").innerHTML = name
+
+                var a = parseFloat(document.getElementById("txt1").value)
+                var b = parseFloat(document.getElementById("txt2").value)
+                var sum = a+b
+                document.getElementById("addition").innerHTML = "Addition : "+sum
+            }
+
+            function Subtract(){
+                let a = parseFloat(document.getElementById("txt3").value)
+                let b = parseFloat(document.getElementById("txt4").value)
+                let sub = a-b
+                document.getElementById("subtraction").innerHTML = "Subtraction : "+sub
+
+            }
+
+            function Division(){
+                let a = parseFloat(document.getElementById("txt5").value)
+                let b = parseFloat(document.getElementById("txt6").value)
+                let div = a/b
+                document.getElementById("Division").innerHTML = "Division : "+div
+            }
+            function Multiply(){
+                let a = parseFloat(document.getElementById("txt7").value)
+                let b = parseFloat(document.getElementById("txt8").value)
+                let mul = a*b
+                document.getElementById("Multiplication").innerHTML = "Multiplication : "+mul
+            }
+        </script>
+
+    </body>
+</html>
